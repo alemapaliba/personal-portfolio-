@@ -1,0 +1,6 @@
+{
+  "name": "Cloud & Software Engineering Portfolio",
+  "description": "Personal portfolio for a Cloud Engineer and Software Developer showcasing AWS cloud architecture, networking, Wi-Fi infrastructure, Starlink connectivity, CCTV systems, and AI-powered applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
